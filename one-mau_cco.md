@@ -227,3 +227,64 @@ Various reports can be sent to the customer or the developer depending upon the 
 
 Hence these are the places where Mail of the reports can be sent directly to the clients.
 4
+9.	Product Support and Maintenance
+
+9.1 JIRA Process
+      There are 2 JIRA boards for One Maaco 
+9.1.1 Product Board
+Tickets are created or taken from backlog in the Product board. We have a dedicated backlog to create, prioritize, and select work for development. 
+9.1.2 Scrum board
+
+Combined CRS Dallas Board for OneMaaco and Autowatch is Created and the sprints are started from this board. 
+
+9.2 Sprint Grooming
+•	The tickets that are to be worked on are selected in the Sprint grooming meeting. This meeting is carried out every two weeks with the Product owner and the QA team. 
+•	The tickets are selected from Backlog
+•	If more research or data needs to be collected for the ticket, it is moved to Ready for grooming.
+•	Once it is groomed, it is moved to Groomed and when it is ready to work on - To Do.
+•	It is then moved into the Kanban board.
+9.3 Sprint Planning
+•	This meeting is conducted every two weeks
+•	This is done at the last day of the current sprint to plan for the next sprint 
+•	The story points are assigned to tickets in this meeting 
+•	The basis for Story points is the complexity and the time it will take to complete the ticket
+•	A fix version is assigned to the ticket – which will be the upcoming sprint
+9.4 Sprints
+•	A sprint lasts 2 weeks 
+•	They are named from A-Z along with the year name
+•	It is important to ensure predictability for the sprint i.e., to complete the tickets assigned for the sprint
+•	The tickets to be worked on is decided in the sprint planning meeting 
+9.5 Tickets
+•	A ticket usually has a title that defines the task and a ticket number to identify the ticket
+•	It has a description of the issue, bug or story 
+•	Screenshots may also be attached to indicate the changes or errors
+•	The ticket is assigned with story points that indicate the difficulty of the ticket
+•	Once the ticket is complete, a comment is placed on it indicating completion or challenges faced if any.
+•	The fix version will be the closest deployment schedule 
+ 
+Ticket Life Cycle
+•	The ticket is always in To Do state before work is started on it 
+•	Once the work is started on the ticket, it is moved to In Progress
+•	Once the work is complete, it is put into Ready for Testing and assigned to QA for testing
+•	When QA is working on it, it goes to In Testing
+•	Once the testing is complete, if no bugs are found, it is moved to In Acceptance
+•	Else it is moved back to In progress and the developer can start reworking on it
+•	If the ticket is In Acceptance, the Product owner reviews it and marks it as Resolved
+9.6 NOC Process
+•	For P1 and P2 incidents we will receive incident updates from NOC-NA@solera.com to the distribution list DL-NOC-Incident-Claims-NA DL-NOC-Incident-Claims-NA@solera.com
+•	The email will have details like incident updates, ticket id and other details about the incident.
+ 
+
+•	And NOC calls will be initiated for P1 and P2 incidents. We will receive an email regarding the call details.
+
+ 
+
+9.7 Notification Emails received by Development team
+
+•	Maaco WSBR report email.
+ 
+
+
+•	Axus configuration alert emails.
+ 
+
